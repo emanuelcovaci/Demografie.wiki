@@ -1,0 +1,1 @@
+nohup python manage.py runserver & nohup json-server --watch dataset/dataset.json > stdout.txt 2> stderr.txt &
